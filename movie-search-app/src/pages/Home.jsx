@@ -24,7 +24,7 @@ function Home() {
 
     const interval = setInterval(() => {
       setHeroIndex(prevIndex => (prevIndex + 1) % movies.length);
-    }, 5000);
+    }, 6000);
 
     return () => clearInterval(interval);
   }, [movies]);
@@ -53,7 +53,7 @@ function Home() {
           transition: "background-image 1s ease-in-out",
         }}
       >
-        <h1>Welcome to Movie Search</h1>
+        <h1>Welcome to Benjaz4K Movie Search</h1>
         <button>Get Started</button>
       </div>
 
