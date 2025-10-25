@@ -1,0 +1,234 @@
+/* ==============================
+   General App Styling
+   ============================== */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #111;
+  color: #fff;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.page-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==============================
+   Navbar
+   ============================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar h2 {
+  color: #f5c518;
+  margin: 0;
+}
+
+.navbar .links a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+.navbar .links a:hover {
+  color: #f5c518;
+}
+
+/* ==============================
+   Slider Section
+   ============================== */
+.slider {
+  width: 100%;
+  height: 100vh; /* full screen */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #000, #333);
+  text-align: center;
+}
+
+.slider h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.slider button {
+  background-color: #f5c518;
+  border: none;
+  padding: 1rem 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.slider button:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* ==============================
+   Search Bar
+   ============================== */
+.search-bar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  gap: 10px;
+}
+
+.search-bar input {
+  width: 300px;
+  max-width: 90%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+}
+
+.search-bar button {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #f5c518;
+  transition: 0.3s;
+}
+
+.search-bar button:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* ==============================
+   Home & Movie Grid
+   ============================== */
+.home {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  width: 100%;
+  padding: 0 20px 40px;
+  box-sizing: border-box;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  width: 100%;
+  flex: 1;
+}
+
+/* ==============================
+   Movie Cards
+   ============================== */
+.movie-card {
+  background-color: #1c1c1c;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  display: block;
+}
+
+.movie-info {
+  padding: 10px;
+  text-align: center;
+  position: relative;
+}
+
+.movie-info h3 {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.movie-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.movie-info button {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #f5c518;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.movie-info button:hover {
+  color: #fff;
+}
+
+/* ==============================
+   Favorites Page
+   ============================== */
+.favorites-page {
+  padding: 2rem 20px;
+  text-align: center;
+}
+
+/* ==============================
+   Responsive Adjustments
+   ============================== */
+@media (max-width: 768px) {
+  .slider h1 {
+    font-size: 2rem;
+  }
+
+  .movie-card img {
+    height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .slider h1 {
+    font-size: 1.5rem;
+  }
+
+  .movie-card img {
+    height: 200px;
+  }
+
+  .search-bar input {
+    width: 200px;
+  }
+}
